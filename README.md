@@ -65,8 +65,14 @@ tests/               33 项离线测试（不需要 API key）
 
 ## 快速开始
 
+仓库地址：<https://github.com/House-N/mini-Agent2>
+
 ```bash
-# 1) 配置密钥：复制模板，或直接复用 ../RAG/.env
+# 0) 克隆
+git clone https://github.com/House-N/mini-Agent2.git
+cd mini-Agent2
+
+# 1) 配置密钥：复制模板并填入 DEEPSEEK_API_KEY
 cp .env.example .env
 
 # 2) 安装（editable）
